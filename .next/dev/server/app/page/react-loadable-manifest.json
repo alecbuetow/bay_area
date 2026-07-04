@@ -1,0 +1,10 @@
+{
+  "[project]/components/BayAreaMap.jsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/BayAreaMap.jsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_leaflet_dist_leaflet-src_12ie3gh.js",
+      "static/chunks/components_BayAreaMap_jsx_19narph._.js",
+      "static/chunks/components_BayAreaMap_jsx_1_x-3pu._.js"
+    ]
+  }
+}

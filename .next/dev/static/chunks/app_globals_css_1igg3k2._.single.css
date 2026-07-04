@@ -1,0 +1,91 @@
+/* [project]/app/globals.css [app-client] (css) */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: #eaeaea;
+  background: #0f1115;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+}
+
+.map-wrap {
+  width: 100%;
+  height: 100vh;
+}
+
+.panel {
+  z-index: 1000;
+  background: #1a1d24;
+  border: 1px solid #2c303a;
+  border-radius: 10px;
+  width: 280px;
+  padding: 16px;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  box-shadow: 0 4px 20px #0006;
+}
+
+.panel h2 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.panel p {
+  color: #9aa0aa;
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+
+.panel label {
+  color: #9aa0aa;
+  margin: 10px 0 4px;
+  font-size: 12px;
+  display: block;
+}
+
+.panel input, .panel select {
+  color: #eaeaea;
+  background: #0f1115;
+  border: 1px solid #2c303a;
+  border-radius: 6px;
+  width: 100%;
+  padding: 6px 8px;
+  font-size: 13px;
+}
+
+.vote-buttons {
+  gap: 8px;
+  margin-top: 14px;
+  display: flex;
+}
+
+.vote-buttons button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  flex: 1;
+  padding: 8px;
+  font-weight: 600;
+}
+
+.vote-yes {
+  color: #fff;
+  background: #2f7d4f;
+}
+
+.vote-no {
+  color: #fff;
+  background: #7d2f3f;
+}
+
+.disclosure {
+  color: #6d7280;
+  margin-top: 14px;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/*# sourceMappingURL=app_globals_css_1igg3k2._.single.css.map*/
